@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-K6VZ6L3D');</script>
+<!-- End Google Tag Manager -->
 <title>Upgrade Challenge</title>
 <meta name="description" content="Авторська система перезапуску блогу за 30 днів">
 <meta property="og:type" content="website">
@@ -26,31 +33,34 @@
 <link rel="stylesheet" href="/assets/landing.css">
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K6VZ6L3D" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 
 <header class="top">
   <div class="wrap">
-    <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
-    <a class="logo" href="#top">UPGRADE <span>CHALLENGE</span></a>
-    <a class="btn" href="#price">Взяти участь<span>&nbsp;→</span></a>
+    <button class="burger" data-track="header_menu_toggle" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+    <a class="logo" data-track="header_logo" href="#top">UPGRADE <span>CHALLENGE</span></a>
+    <a class="btn" href="#price" data-track="header_join">Взяти участь<span>&nbsp;→</span></a>
   </div>
 </header>
 <nav class="menu" id="menu" aria-label="Розділи сторінки" hidden>
-    <a href="#about">Що таке Upgrade Challenge?</a>
-    <a href="#askeza">Особливість челенджу — аскеза</a>
-    <a href="#format">Формат челенджу</a>
-    <a href="#program">Програма</a>
-    <a href="#who">Для кого Upgrade Challenge?</a>
-    <a href="#result">Результат челенджу</a>
-    <a href="#price">Вартість</a>
-    <a href="#author">Авторка</a>
+    <a href="#about" data-track="menu_about">Що таке Upgrade Challenge?</a>
+    <a href="#askeza" data-track="menu_askeza">Особливість челенджу — аскеза</a>
+    <a href="#format" data-track="menu_format">Формат челенджу</a>
+    <a href="#program" data-track="menu_program">Програма</a>
+    <a href="#who" data-track="menu_who">Для кого Upgrade Challenge?</a>
+    <a href="#result" data-track="menu_result">Результат челенджу</a>
+    <a href="#price" data-track="menu_price">Вартість</a>
+    <a href="#author" data-track="menu_author">Авторка</a>
   </nav>
 <div class="menu-backdrop" hidden></div>
 
 <main id="top">
 
 <!-- 1 -->
-<section class="sec b1 hero">
+<section class="sec b1 hero" id="hero">
   <div class="hero-sea" aria-hidden="true"><div class="waves"></div></div>
   <div class="hero-blur" aria-hidden="true"></div>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="water" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.045" numOctaves="2" seed="3" result="n"><animate attributeName="baseFrequency" dur="14s" values="0.006 0.045;0.008 0.055;0.006 0.045" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
@@ -59,7 +69,7 @@
       <img class="hero-photo" src="/assets/img/hero-weather-crop.jpg" width="1062" height="450" alt="Дівчина в сонцезахисних окулярах показує на карту, де всюди написано CONTENT">
       <h1><span class="h-line">Upgrade</span><span class="script" data-text="перезапуск блогу">перезапуск блогу</span><span class="h-line">Challenge</span></h1>
       <p class="sub">авторська система перезапуску блогу за 30 днів</p>
-      <a class="date-pill" href="#format"><i></i>Старт 11.01.2027</a>
+      <a class="date-pill" data-track="hero_start_date" href="#format"><i></i>Старт 11.01.2027</a>
     </div>
     <ul class="pains reveal-stagger">
       <li>Не знаєш, про що знімати Reels?</li>
@@ -70,7 +80,7 @@
     </ul>
     <div class="recognize reveal">
       <p><span>Якщо ти впізнала себе —</span> <span>UPGRADE CHALLENGE для тебе</span></p>
-      <a class="btn btn-pulse" href="#price">Приєднатися</a>
+      <a class="btn btn-pulse" href="#price" data-track="hero_join">Приєднатися</a>
     </div>
   </div>
 </section>
@@ -155,19 +165,19 @@
     </div>
     <div class="weeks reveal-stagger">
       <div class="week">
-        <button class="week-head" type="button" aria-expanded="false" aria-controls="w1"><span><small>1 тиждень</small><h3>Discover &amp; Plan</h3><p>пізнай себе та сплануй блог</p></span><i class="chev" aria-hidden="true"></i></button>
+        <button class="week-head" type="button" aria-expanded="false" aria-controls="w1" data-track="program_week_1"><span><small>1 тиждень</small><h3>Discover &amp; Plan</h3><p>пізнай себе та сплануй блог</p></span><i class="chev" aria-hidden="true"></i></button>
         <div class="week-body" id="w1" role="region" aria-label="Розклад 1 тижня"><div><ol class="cal"><li class="day"><span class="dname">Понеділок <b>11.01</b></span><span class="dtxt">вступний урок, урок «Розпаковка особистості &amp; позиціону&shy;вання»</span></li><li class="day"><span class="dname">Вівторок <b>12.01</b></span><span class="dtxt">зум-знайомство</span></li><li class="day"><span class="dname">Середа <b>13.01</b></span><span class="dtxt">урок «Планування роботи над блогом»</span></li><li class="day"><span class="dname">Четвер <b>14.01</b></span><span class="dtxt">«Як правильно упакувати профіль»</span></li><li class="day"><span class="dname">Пʼятниця <b>15.01</b></span><span class="dtxt">розбори профілів</span></li><li class="day"><span class="dname">Субота <b>16.01</b></span><span class="dtxt">добірка ідей для контенту</span></li><li class="day free"><span class="dname">Неділя <b>17.01</b></span><span class="dtxt">вільний день</span></li></ol></div></div>
       </div>
       <div class="week">
-        <button class="week-head" type="button" aria-expanded="false" aria-controls="w2"><span><small>2 тиждень</small><h3>Create</h3><p>створюй контент</p></span><i class="chev" aria-hidden="true"></i></button>
+        <button class="week-head" type="button" aria-expanded="false" aria-controls="w2" data-track="program_week_2"><span><small>2 тиждень</small><h3>Create</h3><p>створюй контент</p></span><i class="chev" aria-hidden="true"></i></button>
         <div class="week-body" id="w2" role="region" aria-label="Розклад 2 тижня"><div><ol class="cal"><li class="day"><span class="dname">Понеділок <b>18.01</b></span><span class="dtxt">урок «Основні теми та контентні рубрики»</span></li><li class="day"><span class="dname">Вівторок <b>19.01</b></span><span class="dtxt">урок «Yapping та як його знімати»</span></li><li class="day"><span class="dname">Середа <b>20.01</b></span><span class="dtxt">як самостійно себе знімати</span></li><li class="day"><span class="dname">Четвер <b>21.01</b></span><span class="dtxt">урок «Секрети монтажу та оформлення каруселей»</span></li><li class="day"><span class="dname">Пʼятниця <b>22.01</b></span><span class="dtxt">жива зустріч</span></li><li class="day"><span class="dname">Субота <b>23.01</b></span><span class="dtxt">добірка ідей для контенту</span></li><li class="day free"><span class="dname">Неділя <b>24.01</b></span><span class="dtxt">вільний день</span></li></ol></div></div>
       </div>
       <div class="week">
-        <button class="week-head" type="button" aria-expanded="false" aria-controls="w3"><span><small>3 тиждень</small><h3>Grow</h3><p>розвивай блог</p></span><i class="chev" aria-hidden="true"></i></button>
+        <button class="week-head" type="button" aria-expanded="false" aria-controls="w3" data-track="program_week_3"><span><small>3 тиждень</small><h3>Grow</h3><p>розвивай блог</p></span><i class="chev" aria-hidden="true"></i></button>
         <div class="week-body" id="w3" role="region" aria-label="Розклад 3 тижня"><div><ol class="cal"><li class="day"><span class="dname">Понеділок <b>25.01</b></span><span class="dtxt">подкаст «Як створювати цікаві сторітелінги»</span></li><li class="day"><span class="dname">Вівторок <b>26.01</b></span><span class="dtxt">фішки в контенті</span></li><li class="day"><span class="dname">Середа <b>27.01</b></span><span class="dtxt">урок «6 способів набрати аудиторію»</span></li><li class="day"><span class="dname">Четвер <b>28.01</b></span><span class="dtxt">зустріч у зумі</span></li><li class="day free"><span class="dname">Пʼятниця <b>29.01</b></span><span class="dtxt">вільний день</span></li><li class="day"><span class="dname">Субота <b>30.01</b></span><span class="dtxt">добірка ідей для контенту</span></li><li class="day free"><span class="dname">Неділя <b>31.01</b></span><span class="dtxt">вільний день</span></li></ol></div></div>
       </div>
       <div class="week">
-        <button class="week-head" type="button" aria-expanded="false" aria-controls="w4"><span><small>4 тиждень</small><h3>Reflect &amp; Reset</h3><p>підсумки, аналіз та майбутнє</p></span><i class="chev" aria-hidden="true"></i></button>
+        <button class="week-head" type="button" aria-expanded="false" aria-controls="w4" data-track="program_week_4"><span><small>4 тиждень</small><h3>Reflect &amp; Reset</h3><p>підсумки, аналіз та майбутнє</p></span><i class="chev" aria-hidden="true"></i></button>
         <div class="week-body" id="w4" role="region" aria-label="Розклад 4 тижня"><div><ol class="cal"><li class="day"><span class="dname">Понеділок <b>01.02</b></span><span class="dtxt">фішки ведення блогу</span></li><li class="day"><span class="dname">Вівторок <b>02.02</b></span><span class="dtxt">розбори профілів</span></li><li class="day free"><span class="dname">Середа <b>03.02</b></span><span class="dtxt">вільний день</span></li><li class="day"><span class="dname">Четвер <b>04.02</b></span><span class="dtxt">підбиття підсумків</span></li><li class="day free"><span class="dname">Пʼятниця <b>05.02</b></span><span class="dtxt">вільний день</span></li><li class="day"><span class="dname">Субота <b>06.02</b></span><span class="dtxt">добірка ідей для контенту</span></li><li class="day"><span class="dname">Неділя <b>07.02</b></span><span class="dtxt">фінальний зум</span></li></ol></div></div>
       </div>
     </div>
@@ -195,10 +205,10 @@
       <h2>UPGRADE CHALLENGE <span class="script">для тебе, якщо ти:</span></h2>
       <p class="who-hint">Натисни на сердечко біля того, що про тебе</p>
       <div class="who reveal-stagger">
-        <button class="who-card" type="button" aria-pressed="false"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C6 15.1 3 12.4 3 8.9 3 6.1 5.1 4 7.8 4c1.6 0 3.1.7 4.2 1.9C13.1 4.7 14.6 4 16.2 4 18.9 4 21 6.1 21 8.9c0 3.5-3 6.2-7.7 10.5L12 20.6z"/></svg><span>lifestyle-блогерка, яка хоче знайти власний стиль і системність</span></button>
-        <button class="who-card" type="button" aria-pressed="false"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C6 15.1 3 12.4 3 8.9 3 6.1 5.1 4 7.8 4c1.6 0 3.1.7 4.2 1.9C13.1 4.7 14.6 4 16.2 4 18.9 4 21 6.1 21 8.9c0 3.5-3 6.2-7.7 10.5L12 20.6z"/></svg><span>експертка або підприємниця, яка хоче розвивати особистий бренд через контент</span></button>
-        <button class="who-card" type="button" aria-pressed="false"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C6 15.1 3 12.4 3 8.9 3 6.1 5.1 4 7.8 4c1.6 0 3.1.7 4.2 1.9C13.1 4.7 14.6 4 16.2 4 18.9 4 21 6.1 21 8.9c0 3.5-3 6.2-7.7 10.5L12 20.6z"/></svg><span>вже ведеш блог, але відчуваєш хаос у створенні контенту</span></button>
-        <button class="who-card" type="button" aria-pressed="false"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C6 15.1 3 12.4 3 8.9 3 6.1 5.1 4 7.8 4c1.6 0 3.1.7 4.2 1.9C13.1 4.7 14.6 4 16.2 4 18.9 4 21 6.1 21 8.9c0 3.5-3 6.2-7.7 10.5L12 20.6z"/></svg><span>хочеш почати вести блог, але не знаєш, як правильно організувати цей процес</span></button>
+        <button class="who-card" data-track="who_card_1" type="button" aria-pressed="false"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C6 15.1 3 12.4 3 8.9 3 6.1 5.1 4 7.8 4c1.6 0 3.1.7 4.2 1.9C13.1 4.7 14.6 4 16.2 4 18.9 4 21 6.1 21 8.9c0 3.5-3 6.2-7.7 10.5L12 20.6z"/></svg><span>lifestyle-блогерка, яка хоче знайти власний стиль і системність</span></button>
+        <button class="who-card" data-track="who_card_2" type="button" aria-pressed="false"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C6 15.1 3 12.4 3 8.9 3 6.1 5.1 4 7.8 4c1.6 0 3.1.7 4.2 1.9C13.1 4.7 14.6 4 16.2 4 18.9 4 21 6.1 21 8.9c0 3.5-3 6.2-7.7 10.5L12 20.6z"/></svg><span>експертка або підприємниця, яка хоче розвивати особистий бренд через контент</span></button>
+        <button class="who-card" data-track="who_card_3" type="button" aria-pressed="false"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C6 15.1 3 12.4 3 8.9 3 6.1 5.1 4 7.8 4c1.6 0 3.1.7 4.2 1.9C13.1 4.7 14.6 4 16.2 4 18.9 4 21 6.1 21 8.9c0 3.5-3 6.2-7.7 10.5L12 20.6z"/></svg><span>вже ведеш блог, але відчуваєш хаос у створенні контенту</span></button>
+        <button class="who-card" data-track="who_card_4" type="button" aria-pressed="false"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C6 15.1 3 12.4 3 8.9 3 6.1 5.1 4 7.8 4c1.6 0 3.1.7 4.2 1.9C13.1 4.7 14.6 4 16.2 4 18.9 4 21 6.1 21 8.9c0 3.5-3 6.2-7.7 10.5L12 20.6z"/></svg><span>хочеш почати вести блог, але не знаєш, як правильно організувати цей процес</span></button>
       </div>
     </div>
   </div>
@@ -255,7 +265,7 @@
         <p class="old">250$ / 1040 PLN</p>
         <p class="now">24,90$ <span>/</span> 99 PLN</p>
         <p class="seats">Кількість місць обмежена — 25 учасниць</p>
-        <a class="btn btn-pulse btn-lg" href="#price" data-register>Зареєструватися</a>
+        <a class="btn btn-pulse btn-lg" href="#price" data-register data-track="price_register">Зареєструватися</a>
       </div>
     </div>
     <p class="result reveal">Ти приходиш із хаосом у блозі, а виходиш із власною концепцією, контент-системою, досвідом регулярного створення контенту та планом подальшого розвитку.</p>
@@ -286,8 +296,8 @@
         <div class="slide"><img src="/assets/img/author/13.jpg" width="1080" height="1350" loading="lazy" alt="Моя нова ціль"></div>
       </div>
       <div class="car-nav">
-        <button class="car-btn" type="button" data-car="prev" aria-label="Попередній слайд">←</button>
-        <button class="car-btn" type="button" data-car="next" aria-label="Наступний слайд">→</button>
+        <button class="car-btn" type="button" data-car="prev" data-track="author_prev" aria-label="Попередній слайд">←</button>
+        <button class="car-btn" type="button" data-car="next" data-track="author_next" aria-label="Наступний слайд">→</button>
         <span class="car-count" aria-live="polite">1 / 13</span>
       </div>
     </div>
@@ -302,20 +312,20 @@
       <h2>FAQ</h2>
     </div>
     <div class="faq reveal-stagger">
-      <details><summary>Чи підійде мені челендж, якщо я тільки починаю?</summary><div class="ans"><p>Так! UPGRADE CHALLENGE підійде як тим, хто вже веде блог, але хоче систематизувати процес, так і тим, хто тільки починає свій шлях. Ми розберемо основу: позиціонування, концепцію, контентні рубрики, пошук ідей та створення контенту.</p></div></details>
-      <details><summary>Чи підійде програма експертам та підприємцям?</summary><div class="ans"><p>Так! Принципи створення контенту, позиціонування та розвитку особистого бренду актуальні для різних ніш. Ти зможеш адаптувати інструменти та завдання під свою діяльність, аудиторію й цілі.</p></div></details>
-      <details><summary>Скільки часу потрібно приділяти челенджу?</summary><div class="ans"><p>Рекомендую виділяти приблизно 20–40 хвилин на день для роботи над блогом. У деякі дні, особливо під час зйомок, може знадобитися більше часу. Головне — не намагатися зробити все за один день, а рухатися послідовно.</p></div></details>
-      <details><summary>Що таке аскеза і навіщо вона в челенджі?</summary><div class="ans"><p>Аскеза — це добровільне зобов’язання перед собою, яке ти обираєш на 30 днів заради власної цілі.</p><p>Це може бути нова корисна звичка або відмова від того, що відволікає тебе від важливого. Наприклад, щодня приділяти 30 хвилин блогу, публікувати сторіс або обмежити безцільний скролінг. Аскеза допоможе розвивати дисципліну, послідовність і відповідальність перед собою. Вона має бути реалістичною та комфортною для твого життя.</p></div></details>
-      <details><summary>Чи будуть уроки доступні в записі?</summary><div class="ans"><p>Так! Усі навчальні відео будуть доступні в записі 30 днів після завершення челенджу, тому ти зможеш переглядати їх у зручний час і повертатися до матеріалів за потреби.</p></div></details>
-      <details><summary>Чи можна буде поставити запитання та отримати зворотний зв’язок?</summary><div class="ans"><p>Так! Протягом челенджу ти зможеш ставити запитання в чаті, надсилати виконані домашні завдання та отримувати зворотний зв’язок. Також у нас буде спільнота учасниць, де можна обмінюватися досвідом, ідеями та підтримувати одна одну.</p></div></details>
-      <details><summary>Чи обов’язково мати досвід монтажу та зйомки?</summary><div class="ans"><p>Ні! Ми розбиратимемо інструменти створення контенту, монтажу та оформлення. Ти зможеш використовувати доступні тобі інструменти й поступово вдосконалювати свої навички.</p></div></details>
-      <details><summary>Що я матиму після завершення челенджу?</summary><div class="ans"><p>Після 30 днів у тебе буде:</p><ul><li>чіткіше розуміння концепції та позиціонування блогу;</li><li>власні контентні рубрики й база ідей;</li><li>досвід планування та створення контенту;</li><li>розуміння інструментів просування;</li><li>більше впевненості та досвіду регулярної проявленості;</li><li>висновки за результатами місяця;</li><li>план розвитку блогу на наступні 30 днів.</li></ul><p>А ще — нові знайомства, підтримка та досвід проходження цього шляху разом з іншими авторами.</p></div></details>
+      <details><summary data-track="faq_1">Чи підійде мені челендж, якщо я тільки починаю?</summary><div class="ans"><p>Так! UPGRADE CHALLENGE підійде як тим, хто вже веде блог, але хоче систематизувати процес, так і тим, хто тільки починає свій шлях. Ми розберемо основу: позиціонування, концепцію, контентні рубрики, пошук ідей та створення контенту.</p></div></details>
+      <details><summary data-track="faq_2">Чи підійде програма експертам та підприємцям?</summary><div class="ans"><p>Так! Принципи створення контенту, позиціонування та розвитку особистого бренду актуальні для різних ніш. Ти зможеш адаптувати інструменти та завдання під свою діяльність, аудиторію й цілі.</p></div></details>
+      <details><summary data-track="faq_3">Скільки часу потрібно приділяти челенджу?</summary><div class="ans"><p>Рекомендую виділяти приблизно 20–40 хвилин на день для роботи над блогом. У деякі дні, особливо під час зйомок, може знадобитися більше часу. Головне — не намагатися зробити все за один день, а рухатися послідовно.</p></div></details>
+      <details><summary data-track="faq_4">Що таке аскеза і навіщо вона в челенджі?</summary><div class="ans"><p>Аскеза — це добровільне зобов’язання перед собою, яке ти обираєш на 30 днів заради власної цілі.</p><p>Це може бути нова корисна звичка або відмова від того, що відволікає тебе від важливого. Наприклад, щодня приділяти 30 хвилин блогу, публікувати сторіс або обмежити безцільний скролінг. Аскеза допоможе розвивати дисципліну, послідовність і відповідальність перед собою. Вона має бути реалістичною та комфортною для твого життя.</p></div></details>
+      <details><summary data-track="faq_5">Чи будуть уроки доступні в записі?</summary><div class="ans"><p>Так! Усі навчальні відео будуть доступні в записі 30 днів після завершення челенджу, тому ти зможеш переглядати їх у зручний час і повертатися до матеріалів за потреби.</p></div></details>
+      <details><summary data-track="faq_6">Чи можна буде поставити запитання та отримати зворотний зв’язок?</summary><div class="ans"><p>Так! Протягом челенджу ти зможеш ставити запитання в чаті, надсилати виконані домашні завдання та отримувати зворотний зв’язок. Також у нас буде спільнота учасниць, де можна обмінюватися досвідом, ідеями та підтримувати одна одну.</p></div></details>
+      <details><summary data-track="faq_7">Чи обов’язково мати досвід монтажу та зйомки?</summary><div class="ans"><p>Ні! Ми розбиратимемо інструменти створення контенту, монтажу та оформлення. Ти зможеш використовувати доступні тобі інструменти й поступово вдосконалювати свої навички.</p></div></details>
+      <details><summary data-track="faq_8">Що я матиму після завершення челенджу?</summary><div class="ans"><p>Після 30 днів у тебе буде:</p><ul><li>чіткіше розуміння концепції та позиціонування блогу;</li><li>власні контентні рубрики й база ідей;</li><li>досвід планування та створення контенту;</li><li>розуміння інструментів просування;</li><li>більше впевненості та досвіду регулярної проявленості;</li><li>висновки за результатами місяця;</li><li>план розвитку блогу на наступні 30 днів.</li></ul><p>А ще — нові знайомства, підтримка та досвід проходження цього шляху разом з іншими авторами.</p></div></details>
     </div>
     <div class="bye reveal">
       <p class="bye-line">До зустрічі на Upgrade!<svg class="ol-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.6l-1.3-1.2C6 15.1 3 12.4 3 8.9 3 6.1 5.1 4 7.8 4c1.6 0 3.1.7 4.2 1.9C13.1 4.7 14.6 4 16.2 4 18.9 4 21 6.1 21 8.9c0 3.5-3 6.2-7.7 10.5L12 20.6z"/></svg></p>
       <div class="bye-btns" id="contact">
-        <a class="btn btn-pulse btn-lg" href="#price">Зареєструватися</a>
-        <a class="btn ghost btn-lg" href="https://t.me/diana_hubar" target="_blank" rel="noopener">Зв'язатися</a>
+        <a class="btn btn-pulse btn-lg" href="#price" data-track="final_register">Зареєструватися</a>
+        <a class="btn ghost btn-lg" href="https://t.me/diana_hubar" data-track="final_contact_telegram" target="_blank" rel="noopener">Зв'язатися</a>
       </div>
     </div>
   </div>
