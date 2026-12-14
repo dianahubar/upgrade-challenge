@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<title>Привіт, Діана</title>
+<meta name="description" content="Тепле привітання для Діани.">
+</head>
+<body>
+<nav class="nav" aria-label="Навігація"><a href="/" aria-current="page">Привітання</a><a href="/pobazhannia">Побажання</a></nav>
+<main class="card">
+  <div class="top">
+    <h1 class="hi" aria-label="Привіт, Діана!">Привіт, Діана!</h1>
+    <p class="sub">Нехай цей день буде теплим, як ранкове сонце.</p>
+  </div>
+  <svg class="pic" viewBox="0 0 760 380" role="img" aria-label="Схід сонця над пагорбами з квітами">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" style="stop-color:var(--sky2)"/><stop offset="1" style="stop-color:var(--sky1)"/>
+      </linearGradient>
+      <radialGradient id="halo"><stop offset="0" style="stop-color:var(--sun)" stop-opacity=".45"/><stop offset="1" style="stop-color:var(--sun)" stop-opacity="0"/></radialGradient>
+      <g id="fl">
+        <path d="M0 0 C2 -18 -2 -34 0 -48" style="stroke:var(--stem)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        <g transform="translate(0 -52)">
+          <ellipse rx="5" ry="9" cy="-8" style="fill:var(--petal)"/><ellipse rx="5" ry="9" cy="-8" style="fill:var(--petal)" transform="rotate(72)"/>
+          <ellipse rx="5" ry="9" cy="-8" style="fill:var(--petal)" transform="rotate(144)"/><ellipse rx="5" ry="9" cy="-8" style="fill:var(--petal)" transform="rotate(216)"/>
+          <ellipse rx="5" ry="9" cy="-8" style="fill:var(--petal)" transform="rotate(288)"/><circle r="4.5" style="fill:var(--sun)"/>
+        </g>
+      </g>
+    </defs>
+    <rect width="760" height="380" fill="url(#sky)"/>
+    <circle cx="380" cy="250" r="190" fill="url(#halo)"/>
+    <g class="sunr"><circle cx="380" cy="250" r="88" style="fill:var(--sun)"/><circle cx="352" cy="222" r="30" fill="#fff" opacity=".18"/></g>
+    <g style="fill:var(--card)" opacity=".85">
+      <ellipse cx="150" cy="96" rx="46" ry="12"/><ellipse cx="185" cy="88" rx="28" ry="12"/>
+      <ellipse cx="600" cy="120" rx="54" ry="12"/><ellipse cx="572" cy="112" rx="30" ry="12"/>
+    </g>
+    <path d="M0 290 C120 230 240 250 360 280 S620 230 760 262 V380 H0Z" style="fill:var(--h1)"/>
+    <path d="M0 320 C150 280 280 300 420 318 S650 290 760 300 V380 H0Z" style="fill:var(--h2)"/>
+    <path d="M0 350 C180 322 330 340 470 352 S680 330 760 338 V380 H0Z" style="fill:var(--h3)"/>
+    <g id="flowers"></g>
+  </svg>
+  <div class="foot"><span>З теплом і посмішкою</span><span id="d"></span></div>
+</main>
+<script src="/assets/main.js"></script>
+</body>
+</html>

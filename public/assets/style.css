@@ -1,0 +1,48 @@
+/* VOICE: tender, warm, unhurried
+   IDEA: a hand-written postcard at sunrise
+   COLOUR and TYPE: blush ground, deep wine ink, coral sun; Marck Script headings, Manrope text */
+:root{color-scheme:light dark;
+  --bg:light-dark(#fbe6e1,#1d0f14);
+  --card:light-dark(#fff8f5,#2a161d);
+  --ink:light-dark(#3b1a24,#f8e4de);
+  --soft:light-dark(#8a5a63,#c9a3a8);
+  --sun:light-dark(#f0745e,#f28b6f);
+  --sky1:light-dark(#ffd9c9,#3d1d29);
+  --sky2:light-dark(#fff3ec,#2a161d);
+  --h1:light-dark(#f3b6a6,#5a2a38);
+  --h2:light-dark(#e58f86,#73364a);
+  --h3:light-dark(#b8546b,#8c4258);
+  --stem:light-dark(#7a3a4a,#d79aa6);
+  --petal:light-dark(#fff8f5,#ffd9c9)}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;
+  display:grid;grid-template-rows:auto 1fr;justify-items:center;gap:20px;padding:clamp(16px,4vw,48px)}
+a{color:inherit}
+.nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.nav a{text-decoration:none;padding:8px 16px;border-radius:999px;color:var(--soft);font-weight:600;font-size:15px}
+.nav a:hover{color:var(--ink)}
+.nav a[aria-current=page]{background:var(--card);color:var(--ink);box-shadow:0 6px 16px -10px rgb(80 20 40/.4)}
+.card{width:min(760px,100%);background:var(--card);border-radius:28px;overflow:hidden;align-self:start;
+  box-shadow:0 30px 60px -30px rgb(80 20 40/.35),0 2px 0 rgb(255 255 255/.4) inset}
+.top{padding:clamp(28px,5vw,52px) clamp(22px,5vw,56px) 8px;text-align:center}
+.hi{margin:0;font:400 clamp(56px,13vw,112px)/1.05 "Marck Script","Segoe Script",cursive;letter-spacing:.01em}
+.hi.sm{font-size:clamp(44px,9vw,76px)}
+.hi span{display:inline-block;opacity:0;transform:translateY(14px);animation:in .7s cubic-bezier(.2,.7,.2,1) forwards}
+.sub{margin:10px auto 0;max-width:34ch;color:var(--soft);font-size:17px;text-wrap:balance}
+.pic{display:block;width:100%;height:auto;aspect-ratio:760/380}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px clamp(22px,5vw,40px) 20px;color:var(--soft);font-size:14px}
+.sunr{transform-origin:380px 250px;animation:glow 6s ease-in-out infinite}
+.body{padding:20px clamp(22px,5vw,56px) 36px}
+.wishes{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.wishes li{background:var(--bg);border-radius:18px;padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
+.wishes li::before{content:"";flex:none;width:12px;height:12px;margin-top:6px;border-radius:50%;background:var(--sun)}
+.box{margin-top:24px;text-align:center;padding:24px 18px;border-radius:20px;border:2px dashed var(--h1)}
+.box p{margin:0 0 16px;font:400 clamp(26px,5vw,34px)/1.25 "Marck Script","Segoe Script",cursive;min-height:2.5em;display:grid;place-items:center;text-wrap:balance}
+.btn{font:inherit;font-weight:600;border:0;border-radius:999px;padding:12px 22px;background:var(--sun);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{filter:brightness(1.05)}
+.btn:focus-visible,.nav a:focus-visible{outline:3px solid var(--h3);outline-offset:2px}
+.fade{animation:in .5s ease forwards}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes glow{50%{transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){.hi span{animation:none;opacity:1;transform:none}.sunr,.fade{animation:none}}
