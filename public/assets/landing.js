@@ -1,6 +1,6 @@
 {
   // Поява блоків під час прокручування
-  const els = document.querySelectorAll('.reveal, .reveal-stagger, .flip-set');
+  const els = document.querySelectorAll('.reveal, .reveal-stagger');
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver((entries) => {
       for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
@@ -40,5 +40,53 @@
         who.classList.add('touched'); save();
       });
     });
+  }
+
+  // Висувне меню: відкривається бургером, після вибору пункту закривається й плавно веде до блоку
+  const burger = document.querySelector('.burger'), menu = document.getElementById('menu'), shade = document.querySelector('.menu-backdrop');
+  if (burger && menu) {
+    menu.hidden = false; if (shade) shade.hidden = false;
+    const hh = () => document.documentElement.style.setProperty('--hh', document.querySelector('.top').offsetHeight + 'px');
+    hh(); addEventListener('resize', hh);
+    const setOpen = (o) => {
+      burger.setAttribute('aria-expanded', String(o)); burger.setAttribute('aria-label', o ? 'Закрити меню' : 'Меню');
+      menu.classList.toggle('open', o); shade?.classList.toggle('open', o);
+      document.documentElement.style.overflow = o ? 'hidden' : '';
+    };
+    burger.addEventListener('click', () => setOpen(!menu.classList.contains('open')));
+    shade?.addEventListener('click', () => setOpen(false));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+    menu.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href^="#"]'); if (!a) return;
+      const t = document.querySelector(a.getAttribute('href')); if (!t) return;
+      e.preventDefault(); setOpen(false);
+      const top = t.getBoundingClientRect().top + scrollY - document.querySelector('.top').offsetHeight + 1;
+      scrollTo({ top, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      history.replaceState(null, '', a.getAttribute('href'));
+    });
+  }
+
+  // Картки 1-2-3: стартують, коли блок справді на екрані
+  const flips = document.querySelector('.flip-set');
+  if (flips) {
+    if ('IntersectionObserver' in window) {
+      const fo = new IntersectionObserver(([e]) => { if (e.isIntersecting) { flips.classList.add('in'); fo.disconnect(); } }, { threshold: 0.55 });
+      fo.observe(flips);
+    } else flips.classList.add('in');
+  }
+
+  // Програма: кожен тиждень розкривається окремо
+  document.querySelectorAll('.week-head').forEach((b) => b.addEventListener('click', () => {
+    b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') === 'true' ? 'false' : 'true');
+  }));
+
+  // Верхня панель з'являється лише після першого екрана (нижче фрази «авторська система…»)
+  const top = document.querySelector('.top'), sub = document.querySelector('.hero .sub');
+  if (top && sub) {
+    const upd = () => {
+      const past = sub.getBoundingClientRect().bottom < 0;
+      top.classList.toggle('show', past || (menu && menu.classList.contains('open')));
+    };
+    addEventListener('scroll', upd, { passive: true }); upd();
   }
 }
