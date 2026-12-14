@@ -24,7 +24,7 @@ p{margin:0}
 .sec.stripes{background:var(--beige-2);isolation:isolate}
 /* смужки лише трохи виходять за рамку з інформацією, до краю не доходять */
 .sec.stripes::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:calc(min(1120px,100% - 40px) + 80px);translate:-50% 0;
-  background:linear-gradient(90deg,transparent 0 20px,var(--grey) 20px 60px,transparent 60px) 50% 0/80px 100% repeat-x}
+  background:linear-gradient(90deg,transparent 0 22px,var(--grey) 22px 78px,transparent 78px) 50% 0/100px 100% repeat-x}
 @media (max-width:639.98px){.sec.stripes::before{width:calc(100% - 16px)}}
 .sec.stripes .panel{background:var(--beige-1)}
 .sec.grey{background:var(--blue-soft)}
@@ -266,6 +266,8 @@ p{margin:0}
 
 /* 7. До / після */
 .ba-h{width:fit-content}
+.facts .nl{display:block;margin-top:1px}
+.price-h .script{display:block;font-size:1.75em;margin-top:-.16em;line-height:.85}
 .ba-h .script{display:block;text-align:right;font-size:1.7em;line-height:.8;margin:-.18em .55em 0 0}
 .ba{margin-top:36px;border-radius:var(--radius);overflow:hidden;background:#fffaf3}
 .ba-row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:16px clamp(16px,3vw,28px);border-top:1px solid var(--beige-2)}
