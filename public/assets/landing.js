@@ -90,14 +90,13 @@
     addEventListener('scroll', upd, { passive: true }); upd();
   }
 
-  // Аналітика: кожна кнопка й пункт меню надсилає окрему подію в Google Tag Manager
-  window.dataLayer = window.dataLayer || [];
+  // Аналітика: кожна кнопка й пункт меню надсилає окрему подію ui_click у Google Analytics (G-CSBTYRRCEP)
   document.addEventListener('click', (e) => {
     const el = e.target.closest('[data-track]'); if (!el) return;
     const sec = el.closest('section[id], header, nav');
     const state = el.tagName === 'SUMMARY' ? String(el.parentElement.open) : (el.getAttribute('aria-expanded') ?? el.getAttribute('aria-pressed'));
-    window.dataLayer.push({
-      event: 'ui_click',
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', 'ui_click', {
       click_id: el.dataset.track,
       click_text: (el.innerText || el.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 100),
       click_url: el.getAttribute('href') || '',
