@@ -409,12 +409,36 @@ footer{background:var(--ink);color:var(--beige-2);text-align:center;padding:28px
   .date-pill i{animation:none}
 }
 
-/* Пост Instagram у блоці «Хто авторка?» */
-.ig-post{margin-top:24px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.ig-post .instagram-media{background:#fff;border:1px solid #dbdbdb;border-radius:8px;margin:0 auto!important;max-width:540px;min-width:300px;width:100%;padding:0;box-shadow:0 20px 40px -28px rgb(60 40 20/.5)}
-.ig-post blockquote.instagram-media>a{display:block;color:#262626;text-decoration:none;font:600 14px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:center}
-.ig-post blockquote.instagram-media img{display:block;width:100%;height:auto;border-radius:8px 8px 0 0}
-.ig-post blockquote.instagram-media span{display:block;padding:14px;color:#0095f6}
-.ig-post iframe.instagram-media{box-shadow:0 20px 40px -28px rgb(60 40 20/.5)!important;border-radius:8px!important}
-.ig-link{font-weight:700;color:var(--accent);text-decoration:none}
-.ig-link:hover{text-decoration:underline}
+/* Пост у стилі Instagram у блоці «Хто авторка?» */
+.ig-wrap{max-width:470px;margin:0 auto}
+.ig{margin-top:24px;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px -30px rgb(60 40 20/.55);color:#262626;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.ig a{color:inherit;text-decoration:none}
+.ig-head{display:flex;align-items:center;justify-content:space-between;padding:12px 14px}
+.ig-user{display:flex;align-items:center;gap:10px;font-size:14px}
+.ig-ava{width:36px;height:36px;border-radius:50%;padding:2px;background:conic-gradient(from 200deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75);flex:none}
+.ig-ava img{width:100%;height:100%;border-radius:50%;border:2px solid #fff;display:block;object-fit:cover}
+.ig-open{display:grid;place-items:center}
+.ig-media{position:relative;background:#efefef}
+.ig-track{display:block}
+.ig-track ul{display:flex;margin:0;padding:0;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.ig-track ul::-webkit-scrollbar{display:none}
+.ig-track li{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:4/5}
+.ig-track img{width:100%;height:100%;object-fit:cover;display:block}
+.ig-arrow{position:absolute;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;border:0;background:rgb(255 255 255/.85);color:#262626;display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 8px rgb(0 0 0/.15)}
+.ig-arrow[hidden]{display:none}
+.ig-arrow.prev{left:10px}.ig-arrow.next{right:10px}
+.ig-count{position:absolute;top:12px;right:12px;background:rgb(18 18 18/.7);color:#fff;font-size:12px;font-weight:600;padding:4px 9px;border-radius:12px}
+.ig-actions{display:flex;align-items:center;gap:14px;padding:10px 14px 4px;position:relative}
+.ig-actions>button,.ig-actions>a{display:grid;place-items:center;padding:0;border:0;background:none;color:#262626;cursor:pointer}
+.ig-like svg{fill:none;transition:transform .15s}
+.ig-like:hover svg,.ig-actions>a:hover svg{opacity:.6}
+.ig-like[aria-pressed="true"]{color:#ff3040}
+.ig-like[aria-pressed="true"] svg{fill:#ff3040;opacity:1}
+.ig-like.pop svg{animation:ig-pop .45s ease}
+@keyframes ig-pop{0%{transform:scale(1)}40%{transform:scale(1.25)}70%{transform:scale(.92)}100%{transform:scale(1)}}
+.ig-dots{flex:1;display:flex;justify-content:center;gap:4px;margin-right:40px}
+.ig-dots i{width:6px;height:6px;border-radius:50%;background:#c7c7c7}
+.ig-dots i.on{background:#0095f6}
+.ig-more{display:block;padding:6px 14px 16px;font-size:14px;color:#737373!important}
+.ig-more:hover{color:#262626!important}
+@media (max-width:480px){.ig-dots{gap:3px;margin-right:0}.ig-dots i{width:5px;height:5px}}

@@ -8,18 +8,33 @@
     els.forEach((el) => io.observe(el));
   } else els.forEach((el) => el.classList.add('in'));
 
-  // Карусель
-  const track = document.querySelector('.car-track');
-  if (track) {
-    const step = () => (track.querySelector('.slide')?.offsetWidth || 300) + 18;
-    document.querySelector('[data-car="prev"]').addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
-    document.querySelector('[data-car="next"]').addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
-    const count = document.querySelector('.car-count'), total = track.children.length;
-    track.addEventListener('scroll', () => {
-      const end = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
-      const i = end ? total : Math.min(total, Math.round(track.scrollLeft / step()) + 1);
-      if (count) count.textContent = `${i} / ${total}`;
-    }, { passive: true });
+  // Пост у стилі Instagram: гортання слайдів і сердечко «подобається» (запам'ятовується в браузері)
+  const ig = document.querySelector('.ig');
+  if (ig) {
+    const list = ig.querySelector('.ig-track ul'), total = list.children.length;
+    const prev = ig.querySelector('.ig-arrow.prev'), next = ig.querySelector('.ig-arrow.next');
+    const count = ig.querySelector('.ig-count'), dots = [...ig.querySelectorAll('.ig-dots i')];
+    const go = (d) => (e) => { e.preventDefault(); list.scrollBy({ left: d * list.clientWidth, behavior: 'smooth' }); };
+    prev.addEventListener('click', go(-1)); next.addEventListener('click', go(1));
+    const upd = () => {
+      const i = Math.min(total - 1, Math.round(list.scrollLeft / list.clientWidth));
+      prev.hidden = i === 0; next.hidden = i === total - 1;
+      count.textContent = `${i + 1}/${total}`;
+      dots.forEach((d, k) => d.classList.toggle('on', k === i));
+    };
+    list.addEventListener('scroll', upd, { passive: true }); upd();
+    // перетягування мишкою не відкриває Instagram, лише клік
+    let sx = 0; list.addEventListener('pointerdown', (e) => { sx = e.clientX; });
+    list.closest('a').addEventListener('click', (e) => { if (Math.abs(e.clientX - sx) > 8) e.preventDefault(); });
+    const like = ig.querySelector('.ig-like');
+    try { if (localStorage.getItem('uc-ig-like') === '1') like.setAttribute('aria-pressed', 'true'); } catch {}
+    like.addEventListener('click', () => {
+      const on = like.getAttribute('aria-pressed') !== 'true';
+      like.setAttribute('aria-pressed', String(on));
+      like.setAttribute('aria-label', on ? 'Не подобається' : 'Подобається');
+      like.classList.remove('pop'); void like.offsetWidth; if (on) like.classList.add('pop');
+      try { localStorage.setItem('uc-ig-like', on ? '1' : '0'); } catch {}
+    });
   }
 
   // FAQ: відкрите лише одне питання
