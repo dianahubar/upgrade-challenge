@@ -408,3 +408,13 @@ footer{background:var(--ink);color:var(--beige-2);text-align:center;padding:28px
   .reveal,.reveal-stagger>*{opacity:1;transform:none;transition:none}
   .date-pill i{animation:none}
 }
+
+/* Пост Instagram у блоці «Хто авторка?» */
+.ig-post{margin-top:24px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.ig-post .instagram-media{background:#fff;border:1px solid #dbdbdb;border-radius:8px;margin:0 auto!important;max-width:540px;min-width:300px;width:100%;padding:0;box-shadow:0 20px 40px -28px rgb(60 40 20/.5)}
+.ig-post blockquote.instagram-media>a{display:block;color:#262626;text-decoration:none;font:600 14px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:center}
+.ig-post blockquote.instagram-media img{display:block;width:100%;height:auto;border-radius:8px 8px 0 0}
+.ig-post blockquote.instagram-media span{display:block;padding:14px;color:#0095f6}
+.ig-post iframe.instagram-media{box-shadow:0 20px 40px -28px rgb(60 40 20/.5)!important;border-radius:8px!important}
+.ig-link{font-weight:700;color:var(--accent);text-decoration:none}
+.ig-link:hover{text-decoration:underline}
