@@ -417,7 +417,8 @@ footer{background:var(--ink);color:var(--beige-2);text-align:center;padding:28px
 .ig-user{display:flex;align-items:center;gap:10px;font-size:14px}
 .ig-ava{width:36px;height:36px;border-radius:50%;padding:2px;background:conic-gradient(from 200deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75);flex:none}
 .ig-ava img{width:100%;height:100%;border-radius:50%;border:2px solid #fff;display:block;object-fit:cover}
-.ig-open{display:grid;place-items:center}
+.ig .ig-follow{background:#0095f6;color:#fff;font-size:14px;font-weight:600;padding:7px 16px;border-radius:8px;white-space:nowrap;transition:background .15s}
+.ig .ig-follow:hover{background:#1877f2}
 .ig-media{position:relative;background:#efefef}
 .ig-track{display:block}
 .ig-track ul{display:flex;margin:0;padding:0;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
@@ -439,6 +440,6 @@ footer{background:var(--ink);color:var(--beige-2);text-align:center;padding:28px
 .ig-dots{flex:1;display:flex;justify-content:center;gap:4px;margin-right:40px}
 .ig-dots i{width:6px;height:6px;border-radius:50%;background:#c7c7c7}
 .ig-dots i.on{background:#0095f6}
-.ig-more{display:block;padding:6px 14px 16px;font-size:14px;color:#737373!important}
-.ig-more:hover{color:#262626!important}
+.ig-more{display:block;padding:6px 14px 16px;font-size:14px;font-weight:600;color:#0095f6!important}
+.ig-more:hover{color:#00376b!important}
 @media (max-width:480px){.ig-dots{gap:3px;margin-right:0}.ig-dots i{width:5px;height:5px}}
