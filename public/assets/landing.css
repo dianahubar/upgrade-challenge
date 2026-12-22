@@ -365,6 +365,10 @@ p{margin:0}
 .bye-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:24px;scroll-margin-top:120px}
 .date-row{display:none}
 footer{background:var(--ink);color:var(--beige-2);text-align:center;padding:28px 20px;font-size:14px}
+.foot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;margin-top:8px}
+.foot-links a,.foot-links button{font:inherit;color:inherit;background:none;border:0;padding:8px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.foot-links a:hover,.foot-links button:hover{color:#fff}
+.foot-links a:focus-visible,.foot-links button:focus-visible{outline:3px solid var(--beige-2);outline-offset:3px}
 
 @keyframes pulse{50%{opacity:.3}}
 
@@ -443,3 +447,22 @@ footer{background:var(--ink);color:var(--beige-2);text-align:center;padding:28px
 .ig-more{display:block;padding:6px 14px 16px;font-size:14px;font-weight:600;color:#0095f6!important}
 .ig-more:hover{color:#00376b!important}
 @media (max-width:480px){.ig-dots{gap:3px;margin-right:0}.ig-dots i{width:5px;height:5px}}
+
+/* Сторінка про cookie */
+.doc{padding:clamp(28px,5vw,60px) 0;font-size:17px;line-height:1.5}
+.doc .wrap{max-width:760px}
+.doc h1{font-size:clamp(32px,6vw,52px);text-transform:uppercase}
+.doc h1 .script{display:block}
+.doc h2{font-size:clamp(20px,2.6vw,24px);text-transform:none;line-height:1.2;margin-top:36px}
+.doc p,.doc ul{margin-top:12px}
+.doc ul{margin-bottom:0;padding-left:22px}
+.doc li+li{margin-top:6px}
+.doc a:not(.btn){color:var(--accent);text-underline-offset:3px}
+.doc .date{color:var(--muted);font-size:15px}
+.doc .panel{margin-top:14px;padding:clamp(18px,3vw,26px)}
+.doc .panel p:first-child{margin-top:0}
+.doc .panel .btn{margin-top:16px}
+.doc dl{margin:14px 0 0;display:grid;gap:10px}
+.doc dl div{background:#fffaf3;border-radius:16px;padding:16px 20px}
+.doc dt{font-weight:700;overflow-wrap:anywhere}
+.doc dd{margin:4px 0 0}

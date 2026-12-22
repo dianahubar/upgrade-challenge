@@ -1,0 +1,22 @@
+/* Снекбар згоди на cookie. Не залежить від landing.css, бо підключений на всіх сторінках */
+.cc{position:fixed;z-index:30;left:16px;right:16px;bottom:max(16px,env(safe-area-inset-bottom));max-width:760px;margin-inline:auto;
+  display:flex;align-items:center;gap:24px;padding:18px 20px 18px 24px;border-radius:20px;background:#fffaf3;color:#2b2522;
+  font-size:15px;line-height:1.35;box-shadow:0 0 0 1px rgb(60 40 20/.1),0 24px 50px -20px rgb(60 40 20/.55);animation:cc-in .35s ease-out}
+.cc:focus{outline:none}
+.cc p{margin:0;flex:1}
+.cc b{display:block;margin-bottom:4px;font-weight:700}
+.cc a{color:#9b2c3c;font-weight:600;text-underline-offset:3px}
+.cc-btns{display:flex;gap:10px;flex:none}
+/* Обидві кнопки однаково помітні: відмовитися так само легко, як погодитися */
+.cc button{font:inherit;font-weight:700;padding:13px 20px;border:0;border-radius:999px;background:#9b2c3c;color:#fff;cursor:pointer;transition:background .2s}
+.cc button:hover{background:#76202d}
+.cc button:focus-visible,.cc a:focus-visible{outline:3px solid #9b2c3c;outline-offset:3px}
+/* Місце внизу сторінки, щоб снекбар не закривав футер */
+html{padding-bottom:var(--cc-space,0px)}
+@keyframes cc-in{from{opacity:0;transform:translateY(20px)}}
+@media (max-width:640px){
+  .cc{flex-direction:column;align-items:stretch;gap:14px;padding:18px;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));font-size:14px}
+  .cc button{flex:1}
+}
+@media (prefers-reduced-motion:reduce){.cc{animation:none}}
+@media print{.cc{display:none}}
