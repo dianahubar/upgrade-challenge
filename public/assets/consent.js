@@ -68,7 +68,7 @@
     bar.className = 'cc'; bar.tabIndex = -1;
     bar.setAttribute('aria-label', 'Згода на cookie');
     bar.innerHTML = `
-      <p><b>Можна використовувати cookie для аналітики?</b> Так я бачу, що на сайті корисно, а що варто покращити. <a href="/cookie">Докладніше про cookie</a></p>
+      <p><b>Використання файлів cookie</b> За вашою згодою ми використовуємо аналітичні файли cookie, щоб оцінювати відвідуваність і вдосконалювати роботу сайту. Ви можете змінити свій вибір у будь-який час. <a href="/cookie">Докладніше про cookie</a></p>
       <div class="cc-btns"><button type="button" data-v="denied">Відхилити</button><button type="button" data-v="granted">Дозволити</button></div>`;
     bar.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => decide(b.dataset.v)));
     document.body.prepend(bar); fit();
